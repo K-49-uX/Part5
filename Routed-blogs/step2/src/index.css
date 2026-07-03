@@ -1,0 +1,3 @@
+body { font-family: system-ui, sans-serif; padding: 1rem }
+.blog { padding: 0.5rem; border: 1px solid #ccc; margin-bottom: 0.5rem }
+.notification { color: green; margin: 0.5rem 0 }
